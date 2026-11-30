@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-TRUTH-PURPOSE-001",
+  "matter_sha256": "e5ed7c7ba87695dda8be58ebf3162c6cc5dca94dea7fa9929b4b035502683f21",
+  "office": "grammarian",
+  "reviewer_id": "GI-COUNCIL-TRUTH-PURPOSE-001:07-grammarian",
+  "reviewer_system_id": "ChatGPT-GPT-6.2-current-conversation",
+  "logical_pass_id": "GI-COUNCIL-TRUTH-PURPOSE-001:07-grammarian",
+  "mode": "non_authoring_read_only",
+  "decision": "approve_with_conditions",
+  "deliberation": "Preserve the exact Steward wording. Truthful provisional findings are not certified claims; intelligible mathematics is not internal status narration.",
+  "discharged_obligations": [
+    "Compared wording and the existing exposition sequence."
+  ],
+  "findings": [
+    "Semantic distinctions remain intact."
+  ],
+  "conditions": [
+    "Quote the directive verbatim and explain substance with qualifications."
+  ],
+  "residual_uncertainty": [
+    "Same-system advisory logical pass; not independent external judgment. Downstream conduct remains to be demonstrated."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-TRUTH-PURPOSE-001/proposal.md",
+    "https://github.com/grandchallenge/MATH-PROGRAMME/blob/b387e9ecbdf4c7df2c8b64203b4eeaccf700c773/docs/CHAIDEZ_PEDAGOGICAL_PROTOCOL.md",
+    "https://github.com/grandchallenge/INTELLECT/blob/1448234a8107de3234e5425e7cf7226a29d5230f/governance/steward_directives/GI-STEWARD-0003.md"
+  ]
+}

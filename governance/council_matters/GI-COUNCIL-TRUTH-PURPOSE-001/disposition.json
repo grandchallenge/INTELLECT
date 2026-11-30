@@ -1,0 +1,36 @@
+{
+  "authority_boundary": "This compilation validates and summarizes Council records. It does not approve, merge, activate, ratify, or certify.",
+  "conditions": [
+    "Preserve mandatory safeguards; use existing publication and review routes; add no forms, gates, metrics or workflows; report actual protected admission separately."
+  ],
+  "matter_id": "GI-COUNCIL-TRUTH-PURPOSE-001",
+  "matter_sha256": "e5ed7c7ba87695dda8be58ebf3162c6cc5dca94dea7fa9929b4b035502683f21",
+  "office_decisions": {
+    "adversary": "approve_with_conditions",
+    "amanuensis": "approve_with_conditions",
+    "axiomatist": "approve_with_conditions",
+    "cartographer": "approve_with_conditions",
+    "composer": "approve_with_conditions",
+    "formalist": "approve_with_conditions",
+    "grammarian": "approve_with_conditions",
+    "referee": "approve_with_conditions",
+    "steward": "approve_with_conditions",
+    "verifier": "approve_with_conditions"
+  },
+  "procedural_disposition": "ready_with_conditions",
+  "ready_for_human_disposition": true,
+  "review_count": 10,
+  "review_sha256": {
+    "adversary": "aa378455e06a55c438ed1023e180c72e7dd32609d175752ff7487d4b8fa39a30",
+    "amanuensis": "e3ca5ace3e2a311a4788bea1abc339ae2ccb1790568f81863ca16cf9d599f805",
+    "axiomatist": "fb5af344ea2d64494abfc757220cef16a91f2cc7abaaf360fd8e7384a6033072",
+    "cartographer": "242051e2425c0e89008d8022c8ab96deaeb7bfc7dce459eb141dee383556ea36",
+    "composer": "1b667295efc78d40a178f04914c1fea11289c2aa33870b838b804d31515a5304",
+    "formalist": "0785b5ab2c7c69f5f826032a52ae591ac20461f035a8689f11ea5b2db9a5c23f",
+    "grammarian": "6de9a63579a6c778b1a2d6f3e3f7db52b7b8f6fdb25e073827b20209205e0e35",
+    "referee": "b1393da7d59f01ed5cd7aa2e945ffc7d68ddb35f15cf53df6363ebe3d0ddf4a7",
+    "steward": "7efcb0ce2132f58a11cd8ccc7650bffe07d662d5238ff5526ef8942b5d5ac41d",
+    "verifier": "505edfe7e8c401a803c59640d40102be1160c251ccd7102d3f867085746d3760"
+  },
+  "schema_version": "1.0"
+}

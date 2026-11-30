@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-TRUTH-PURPOSE-001",
+  "matter_sha256": "e5ed7c7ba87695dda8be58ebf3162c6cc5dca94dea7fa9929b4b035502683f21",
+  "office": "cartographer",
+  "reviewer_id": "GI-COUNCIL-TRUTH-PURPOSE-001:02-cartographer",
+  "reviewer_system_id": "ChatGPT-GPT-6.2-current-conversation",
+  "logical_pass_id": "GI-COUNCIL-TRUTH-PURPOSE-001:02-cartographer",
+  "mode": "non_authoring_read_only",
+  "decision": "approve_with_conditions",
+  "deliberation": "The CMDG charter permits reuse and requires dependency architecture, while CM4 direct semantic edges remain absent. More proof extensions do not discharge that gap. Existing pedagogy and publication routes suffice.",
+  "discharged_obligations": [
+    "Compared CMDG scope, CM4 workset and publication route."
+  ],
+  "findings": [
+    "Use the existing research and exposition path, not a parallel programme."
+  ],
+  "conditions": [
+    "Retain mathematical work and its actual outstanding obligations."
+  ],
+  "residual_uncertainty": [
+    "Same-system advisory logical pass; not independent external judgment. Downstream conduct remains to be demonstrated."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-TRUTH-PURPOSE-001/proposal.md",
+    "https://github.com/grandchallenge/MATH-PROGRAMME/blob/b387e9ecbdf4c7df2c8b64203b4eeaccf700c773/research/cmdg/GRAPH_ROOT_CM4_001.md",
+    "https://github.com/grandchallenge/INTELLECT/blob/1448234a8107de3234e5425e7cf7226a29d5230f/governance/steward_directives/GI-STEWARD-0003.md"
+  ]
+}

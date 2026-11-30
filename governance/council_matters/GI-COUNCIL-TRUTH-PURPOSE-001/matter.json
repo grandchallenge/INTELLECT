@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-TRUTH-PURPOSE-001",
+  "title": "Discovery, understanding and conveyance of truth; process serves purpose",
+  "status": "before_council",
+  "decision_class": "advisory operating-doctrine clarification within existing authority",
+  "proposal_path": "governance/council_matters/GI-COUNCIL-TRUTH-PURPOSE-001/proposal.md",
+  "proposal_sha256": "b188b94ee50bdd76904bf253450afbafafa9f93d48e26dfeeff057935d6720eb",
+  "authority": {
+    "council_effect": "advisory",
+    "reserved_disposition": "human_steward",
+    "automation_may_activate": false,
+    "automation_may_certify_mathematics": false
+  },
+  "required_offices": [
+    "axiomatist",
+    "cartographer",
+    "verifier",
+    "adversary",
+    "formalist",
+    "steward",
+    "grammarian",
+    "composer",
+    "amanuensis",
+    "referee"
+  ],
+  "allowed_decisions": [
+    "approve",
+    "approve_with_conditions",
+    "changes_requested",
+    "reject",
+    "abstain"
+  ],
+  "review_directory": "governance/council_matters/GI-COUNCIL-TRUTH-PURPOSE-001/reviews",
+  "disposition_path": "governance/council_matters/GI-COUNCIL-TRUTH-PURPOSE-001/disposition.json"
+}

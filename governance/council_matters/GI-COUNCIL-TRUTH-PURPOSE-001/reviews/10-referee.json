@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-TRUTH-PURPOSE-001",
+  "matter_sha256": "e5ed7c7ba87695dda8be58ebf3162c6cc5dca94dea7fa9929b4b035502683f21",
+  "office": "referee",
+  "reviewer_id": "GI-COUNCIL-TRUTH-PURPOSE-001:10-referee",
+  "reviewer_system_id": "ChatGPT-GPT-6.2-current-conversation",
+  "logical_pass_id": "GI-COUNCIL-TRUTH-PURPOSE-001:10-referee",
+  "mode": "non_authoring_read_only",
+  "decision": "approve_with_conditions",
+  "deliberation": "The proposal addresses purpose displacement while retaining all claim and authority boundaries. Its efficacy must be demonstrated through research and exposition, not a merge.",
+  "discharged_obligations": [
+    "Read-only reconciliation of the preceding nine office findings against acceptance."
+  ],
+  "findings": [
+    "Recommend protected integration as advisory interpretation, not ratification or certification."
+  ],
+  "conditions": [
+    "Preserve mandatory safeguards; use existing publication and review routes; add no forms, gates, metrics or workflows; report actual protected admission separately."
+  ],
+  "residual_uncertainty": [
+    "Same-system advisory logical pass; not independent external judgment. Downstream conduct remains to be demonstrated."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-TRUTH-PURPOSE-001/proposal.md",
+    "https://github.com/grandchallenge/INTELLECT/blob/1448234a8107de3234e5425e7cf7226a29d5230f/CONSTITUTION.md",
+    "https://github.com/grandchallenge/INTELLECT/blob/1448234a8107de3234e5425e7cf7226a29d5230f/governance/steward_directives/GI-STEWARD-0003.md"
+  ]
+}
