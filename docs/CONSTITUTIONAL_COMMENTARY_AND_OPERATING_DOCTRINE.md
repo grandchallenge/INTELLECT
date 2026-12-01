@@ -63,6 +63,38 @@ failures. Execution without criticism scales error.
 The Constitution separates these capacities so none can silently dominate the
 whole.
 
+### Research purpose and proportion
+
+The Human Steward reaffirmed on 2026-11-29:
+
+> Process is a means to an end. Our end is discovery, understanding and conveyance of truth.
+
+Discovery, understanding and faithful conveyance are research deliverables,
+not rewards deferred until administrative closure. Proof and verification
+protect truth; reconstruction illuminates it; infrastructure and governance
+serve its discovery and dissemination. An increase in proof volume, graph
+size or procedural throughput is not by itself scientific progress.
+
+At material research advances, explain what the object is, why it matters,
+the mechanism that produces the result, what the evidence supports, and what
+remains uncertain. Use concrete examples, source links and mathematical
+arguments appropriate to the audience. Convey qualified provisional and
+negative results without promoting their claim status. Use the existing
+publication and pedagogy standards, including their disclosure boundaries.
+
+Before extending work or introducing process, exercise the existing Purpose
+and Capacity Minder responsibilities: identify the material understanding,
+discovery, conveyance or necessary protection it serves. Prefer substantive
+execution, intelligible exposition and reuse to additional machinery. This
+does not authorize bypassing necessary verification, safety or reserved
+authority. It creates no additional form, gate, workflow, metric or approval.
+The quality and accessibility of the resulting work, not the existence of
+this statement, are the evidence of its implementation.
+
+Council advisory: [GI-COUNCIL-TRUTH-PURPOSE-001](../governance/council_matters/GI-COUNCIL-TRUTH-PURPOSE-001/proposal.md).
+The advisory interpretation neither amends the Constitution nor confers
+mathematical certification.
+
 ## II. The three orders
 
 The Minders govern how thought moves through time. The Council governs the

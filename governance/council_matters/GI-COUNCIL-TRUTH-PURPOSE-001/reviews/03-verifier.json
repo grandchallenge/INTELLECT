@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-TRUTH-PURPOSE-001",
+  "matter_sha256": "e5ed7c7ba87695dda8be58ebf3162c6cc5dca94dea7fa9929b4b035502683f21",
+  "office": "verifier",
+  "reviewer_id": "GI-COUNCIL-TRUTH-PURPOSE-001:03-verifier",
+  "reviewer_system_id": "ChatGPT-GPT-6.2-current-conversation",
+  "logical_pass_id": "GI-COUNCIL-TRUTH-PURPOSE-001:03-verifier",
+  "mode": "non_authoring_read_only",
+  "decision": "approve_with_conditions",
+  "deliberation": "A kernel check verifies a formal statement, not understanding or reader comprehension. Exposition cannot substitute for evidence, but qualified provisional results can be explained before certification.",
+  "discharged_obligations": [
+    "Compared claim discipline with existing open-research instructions."
+  ],
+  "findings": [
+    "Truthful conveyance need not await certification."
+  ],
+  "conditions": [
+    "Make exact support, scope and uncertainty visible."
+  ],
+  "residual_uncertainty": [
+    "Same-system advisory logical pass; not independent external judgment. Downstream conduct remains to be demonstrated."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-TRUTH-PURPOSE-001/proposal.md",
+    "https://github.com/grandchallenge/MATH-PROGRAMME/blob/b387e9ecbdf4c7df2c8b64203b4eeaccf700c773/docs/GRAND_CHALLENGE_PEDAGOGY_STANDARD.md",
+    "https://github.com/grandchallenge/INTELLECT/blob/1448234a8107de3234e5425e7cf7226a29d5230f/governance/steward_directives/GI-STEWARD-0003.md"
+  ]
+}
