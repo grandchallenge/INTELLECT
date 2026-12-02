@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-RESEARCH-THROUGHPUT-001",
+  "title": "Research throughput after infrastructure stabilization",
+  "status": "before_council",
+  "decision_class": "advisory strategic research prioritization under existing authority",
+  "proposal_path": "governance/council_matters/GI-COUNCIL-RESEARCH-THROUGHPUT-001/proposal.md",
+  "proposal_sha256": "4dca956ba8d3bba63f4b0b631676c429ee91134afce4ca96b201c938290fc620",
+  "authority": {
+    "council_effect": "advisory",
+    "reserved_disposition": "human_steward",
+    "automation_may_activate": false,
+    "automation_may_certify_mathematics": false
+  },
+  "required_offices": [
+    "axiomatist",
+    "cartographer",
+    "verifier",
+    "adversary",
+    "formalist",
+    "steward",
+    "grammarian",
+    "composer",
+    "amanuensis",
+    "referee"
+  ],
+  "allowed_decisions": [
+    "approve",
+    "approve_with_conditions",
+    "changes_requested",
+    "reject",
+    "abstain"
+  ],
+  "review_directory": "governance/council_matters/GI-COUNCIL-RESEARCH-THROUGHPUT-001/reviews",
+  "disposition_path": "governance/council_matters/GI-COUNCIL-RESEARCH-THROUGHPUT-001/disposition.json"
+}
