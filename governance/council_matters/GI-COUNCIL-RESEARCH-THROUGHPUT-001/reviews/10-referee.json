@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-RESEARCH-THROUGHPUT-001",
+  "matter_sha256": "e75af15d591a5e914c4b886478372f4d910c37627e91a96877a3f0c2b2cece15",
+  "office": "referee",
+  "reviewer_id": "openai-gpt-6.2-GI-COUNCIL-RESEARCH-THROUGHPUT-001-referee-logical-pass-1",
+  "decision": "approve_with_conditions",
+  "deliberation": "Pass metadata: reviewer_system_id=openai-gpt-6.2; logical_pass_id=GI-COUNCIL-RESEARCH-THROUGHPUT-001/referee/read-only-v1; mode=non_authoring_read_only; exact_subject=matter_sha256:e75af15d591a5e914c4b886478372f4d910c37627e91a96877a3f0c2b2cece15; proposal_commit=216d12537204b6c67ccd72820e76ce664ffe6882. Same system, distinct logical office pass, not independent runtime. The proposal respects existing authority. Prioritize authorized mathematical work and verified closure; judge the observation cycle by evidence rather than adoption. Advisory readiness is not activation.",
+  "discharged_obligations": [
+    "Reconcile the office conditions without candidate mutation."
+  ],
+  "findings": [
+    "Conditional advisory support; aggregate improvement remains unproved."
+  ],
+  "conditions": [
+    "Preserve authority, protected specialist and certification gates; prioritize exact evidence-backed mathematical advances and admission/custody obligations; use eligible existing capacity; measure comparable cohorts, missingness, CI relevance and latency without quotas; retain negative results, hard tasks and uncertainty; avoid new infrastructure, destructive disposal or resource commitments absent required authority; record outcomes in existing surfaces."
+  ],
+  "residual_uncertainty": [
+    "No measured throughput gain; reserved decisions require separate authenticated disposition."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-RESEARCH-THROUGHPUT-001/proposal.md",
+    "governance/steward_directives/GI-STEWARD-0003.md",
+    "governance/council_matters/GI-COUNCIL-OPERATING-BURDEN-002/disposition.json",
+    "https://github.com/grandchallenge/CONTROL/issues/118#issuecomment-7344278453",
+    "https://github.com/orgs/grandchallenge/projects/2"
+  ]
+}

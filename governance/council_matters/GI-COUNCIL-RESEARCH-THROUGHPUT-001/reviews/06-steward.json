@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-RESEARCH-THROUGHPUT-001",
+  "matter_sha256": "e75af15d591a5e914c4b886478372f4d910c37627e91a96877a3f0c2b2cece15",
+  "office": "steward",
+  "reviewer_id": "openai-gpt-6.2-GI-COUNCIL-RESEARCH-THROUGHPUT-001-steward-logical-pass-1",
+  "decision": "approve_with_conditions",
+  "deliberation": "Pass metadata: reviewer_system_id=openai-gpt-6.2; logical_pass_id=GI-COUNCIL-RESEARCH-THROUGHPUT-001/steward/read-only-v1; mode=non_authoring_read_only; exact_subject=matter_sha256:e75af15d591a5e914c4b886478372f4d910c37627e91a96877a3f0c2b2cece15; proposal_commit=216d12537204b6c67ccd72820e76ce664ffe6882. Same system, distinct logical office pass, not independent runtime. X: is near full; increasing concurrent work without diagnosing the bottleneck may worsen throughput. No destructive disposal or paid expansion is authorized.",
+  "discharged_obligations": [
+    "Assess proportionality and reversibility."
+  ],
+  "findings": [
+    "Prioritize mathematics; reuse existing compute and artifacts."
+  ],
+  "conditions": [
+    "No new allocation, deletion or permission expansion without applicable authorization."
+  ],
+  "residual_uncertainty": [
+    "Storage growth and provider availability not measured."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-RESEARCH-THROUGHPUT-001/proposal.md",
+    "https://github.com/grandchallenge/CONTROL/issues/118#issuecomment-7344278453",
+    "governance/steward_directives/GI-STEWARD-0003.md"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "authority_boundary": "This compilation validates and summarizes Council records. It does not approve, merge, activate, ratify, or certify.",
+  "conditions": [
+    "Preserve authority, protected specialist and certification gates; prioritize exact evidence-backed mathematical advances and admission/custody obligations; use eligible existing capacity; measure comparable cohorts, missingness, CI relevance and latency without quotas; retain negative results, hard tasks and uncertainty; avoid new infrastructure, destructive disposal or resource commitments absent required authority; record outcomes in existing surfaces."
+  ],
+  "matter_id": "GI-COUNCIL-RESEARCH-THROUGHPUT-001",
+  "matter_sha256": "e75af15d591a5e914c4b886478372f4d910c37627e91a96877a3f0c2b2cece15",
+  "office_decisions": {
+    "adversary": "approve_with_conditions",
+    "amanuensis": "approve_with_conditions",
+    "axiomatist": "approve_with_conditions",
+    "cartographer": "approve_with_conditions",
+    "composer": "approve_with_conditions",
+    "formalist": "approve_with_conditions",
+    "grammarian": "approve_with_conditions",
+    "referee": "approve_with_conditions",
+    "steward": "approve_with_conditions",
+    "verifier": "approve_with_conditions"
+  },
+  "procedural_disposition": "ready_with_conditions",
+  "ready_for_human_disposition": true,
+  "review_count": 10,
+  "review_sha256": {
+    "adversary": "070916c25ec2dff9e42a120137e7402691c59ce7f5122233fcab95dd3837a760",
+    "amanuensis": "651719874d1812a3495e3b5adf006db5268fd43b0e555298e3797a6c30b49f4a",
+    "axiomatist": "795600e615045b96da17621ef000017c07a23ddc32005d7f1987adac0c6a432b",
+    "cartographer": "153d8309a04236053f6ae7911b669b172784cc57c78a9e71ef27b921eb33a94f",
+    "composer": "b69a5fa59c6f404890f437d725b2ebc915db66ebcc42a8fb76576e2078676f85",
+    "formalist": "1df46725237dc9af4568e4a8c470624a62e1de88f821268823c6e65a8fc1fe58",
+    "grammarian": "5a560c76ec558eadc2371590161fde64c70381aaab87c85c9d34e0e22915b0de",
+    "referee": "3ed1bb29be17f8f4bd7dadb0040a89dc87b9227a7541965bb39ee3ed5963ac44",
+    "steward": "ccc5b1d522b92eebd5bbbc069f8e98f3052ee9035d324b1b2f1b75d1f2fd33e9",
+    "verifier": "3712537899cbecaa11099b5abae948669e2aae6c2fa35ddb9d9a9d37f3a96652"
+  },
+  "schema_version": "1.0"
+}
