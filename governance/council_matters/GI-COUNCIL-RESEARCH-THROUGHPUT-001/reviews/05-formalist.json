@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-RESEARCH-THROUGHPUT-001",
+  "matter_sha256": "e75af15d591a5e914c4b886478372f4d910c37627e91a96877a3f0c2b2cece15",
+  "office": "formalist",
+  "reviewer_id": "openai-gpt-6.2-GI-COUNCIL-RESEARCH-THROUGHPUT-001-formalist-logical-pass-1",
+  "decision": "approve_with_conditions",
+  "deliberation": "Pass metadata: reviewer_system_id=openai-gpt-6.2; logical_pass_id=GI-COUNCIL-RESEARCH-THROUGHPUT-001/formalist/read-only-v1; mode=non_authoring_read_only; exact_subject=matter_sha256:e75af15d591a5e914c4b886478372f4d910c37627e91a96877a3f0c2b2cece15; proposal_commit=216d12537204b6c67ccd72820e76ce664ffe6882. Same system, distinct logical office pass, not independent runtime. Use an explicit record in existing surfaces: claim, hypotheses, evidence identity, result kind, verification gate, disposition, predecessor and unresolved obligation. Multiple replays need not be multiple advances.",
+  "discharged_obligations": [
+    "Define measurable state distinctions."
+  ],
+  "findings": [
+    "Elapsed latency differs from compute consumption."
+  ],
+  "conditions": [
+    "Bind observations to exact source, cohort and stage; report missingness; no new mandatory infrastructure."
+  ],
+  "residual_uncertainty": [
+    "Semantic claim equivalence may need specialist judgment."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-RESEARCH-THROUGHPUT-001/proposal.md",
+    "governance/steward_directives/GI-STEWARD-0003.md",
+    "governance/council_matters/GI-COUNCIL-OPERATING-BURDEN-002/disposition.json"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-RESEARCH-THROUGHPUT-001",
+  "matter_sha256": "e75af15d591a5e914c4b886478372f4d910c37627e91a96877a3f0c2b2cece15",
+  "office": "adversary",
+  "reviewer_id": "openai-gpt-6.2-GI-COUNCIL-RESEARCH-THROUGHPUT-001-adversary-logical-pass-1",
+  "decision": "approve_with_conditions",
+  "deliberation": "Pass metadata: reviewer_system_id=openai-gpt-6.2; logical_pass_id=GI-COUNCIL-RESEARCH-THROUGHPUT-001/adversary/read-only-v1; mode=non_authoring_read_only; exact_subject=matter_sha256:e75af15d591a5e914c4b886478372f4d910c37627e91a96877a3f0c2b2cece15; proposal_commit=216d12537204b6c67ccd72820e76ce664ffe6882. Same system, distinct logical office pass, not independent runtime. Metrics can be gamed by splitting lemmas, cherry-picking easy cases, relabeling stale claims, suppressing negative results or skipping essential CI. Concurrency can amplify storage and admission congestion.",
+  "discharged_obligations": [
+    "Challenge incentives and boundary failures without candidate mutation."
+  ],
+  "findings": [
+    "A 14-day observation is not proof of causality."
+  ],
+  "conditions": [
+    "Deduplicate claim identities, stratify task mix, conservatively replay unknown dependency impacts, retain hard problems and negative results; never bypass gates."
+  ],
+  "residual_uncertainty": [
+    "Hidden dependencies and causal attribution remain uncertain."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-RESEARCH-THROUGHPUT-001/proposal.md",
+    "governance/council_matters/GI-COUNCIL-OPERATING-BURDEN-002/disposition.json",
+    "https://github.com/grandchallenge/CONTROL/issues/118#issuecomment-7344278453",
+    "governance/steward_directives/GI-STEWARD-0003.md"
+  ]
+}

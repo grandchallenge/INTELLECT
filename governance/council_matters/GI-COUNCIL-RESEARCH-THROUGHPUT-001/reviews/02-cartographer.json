@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-RESEARCH-THROUGHPUT-001",
+  "matter_sha256": "e75af15d591a5e914c4b886478372f4d910c37627e91a96877a3f0c2b2cece15",
+  "office": "cartographer",
+  "reviewer_id": "openai-gpt-6.2-GI-COUNCIL-RESEARCH-THROUGHPUT-001-cartographer-logical-pass-1",
+  "decision": "approve_with_conditions",
+  "deliberation": "Pass metadata: reviewer_system_id=openai-gpt-6.2; logical_pass_id=GI-COUNCIL-RESEARCH-THROUGHPUT-001/cartographer/read-only-v1; mode=non_authoring_read_only; exact_subject=matter_sha256:e75af15d591a5e914c4b886478372f4d910c37627e91a96877a3f0c2b2cece15; proposal_commit=216d12537204b6c67ccd72820e76ce664ffe6882. Same system, distinct logical office pass, not independent runtime. The chain is eligibility, custody, proof/computation, verification, adjudication and admission. Repair the stage actually constraining progress. Zero generic recoveries does not make 14 old candidates safe to merge.",
+  "discharged_obligations": [
+    "Map dependencies and ownership."
+  ],
+  "findings": [
+    "Keep one queue; distinguish blocked and available work."
+  ],
+  "conditions": [
+    "Route consequential obligations to native owners; fill slots only from eligible assignments."
+  ],
+  "residual_uncertainty": [
+    "Stage-specific arrival and service rates unmeasured."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-RESEARCH-THROUGHPUT-001/proposal.md",
+    "https://github.com/orgs/grandchallenge/projects/2",
+    "https://github.com/grandchallenge/CONTROL/issues/118#issuecomment-7344278453"
+  ]
+}

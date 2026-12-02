@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-RESEARCH-THROUGHPUT-001",
+  "matter_sha256": "e75af15d591a5e914c4b886478372f4d910c37627e91a96877a3f0c2b2cece15",
+  "office": "verifier",
+  "reviewer_id": "openai-gpt-6.2-GI-COUNCIL-RESEARCH-THROUGHPUT-001-verifier-logical-pass-1",
+  "decision": "approve_with_conditions",
+  "deliberation": "Pass metadata: reviewer_system_id=openai-gpt-6.2; logical_pass_id=GI-COUNCIL-RESEARCH-THROUGHPUT-001/verifier/read-only-v1; mode=non_authoring_read_only; exact_subject=matter_sha256:e75af15d591a5e914c4b886478372f4d910c37627e91a96877a3f0c2b2cece15; proposal_commit=216d12537204b6c67ccd72820e76ce664ffe6882. Same system, distinct logical office pass, not independent runtime. The canary and unattended receipts support recovery; 755 unit tests alone do not. Compare exact statements, replay relevant artifacts, retain negative results. Comparator success is not theorem certification.",
+  "discharged_obligations": [
+    "Distinguish operational and scientific evidence."
+  ],
+  "findings": [
+    "Comparative baseline requires exact identities and denominator coverage."
+  ],
+  "conditions": [
+    "Sample evidence quality; retain invalidated and inconclusive results."
+  ],
+  "residual_uncertainty": [
+    "No measured throughput baseline."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-RESEARCH-THROUGHPUT-001/proposal.md",
+    "https://github.com/grandchallenge/CONTROL/issues/118#issuecomment-7344278453",
+    "https://github.com/grandchallenge/MATHFORGE/pull/553"
+  ]
+}
