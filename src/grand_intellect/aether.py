@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from typing import Any, Callable
 from urllib import error, request
 
-from .fabric import AppendReceipt
+from .fabric import AppendReceipt, JournalCutIdentity
 from .model import IntellectEvent
 
 
@@ -56,6 +56,10 @@ class AetherHttpFabric:
         self.base_url = base_url.rstrip("/")
         self.bearer_token = bearer_token
         self.namespace = namespace
+        if set(schema_ref) != {"version", "digest"} or not all(
+            isinstance(schema_ref[k], str) and schema_ref[k] for k in schema_ref
+        ):
+            raise ValueError("schema_ref must bind a version and digest")
         self.schema_ref = dict(schema_ref)
         self.attributes = attributes or AetherAttributeMap()
         self.timeout_seconds = timeout_seconds
@@ -97,12 +101,27 @@ class AetherHttpFabric:
                 "datoms": datoms,
             },
         )
-        cut = _extract_cut(response)
+        cut = _extract_cut(response.get("committed_cut"))
+        prior = _extract_cut(response.get("prior_cut"))
+        replayed = response.get("idempotent_replay")
+        appended = response.get("appended")
+        if (
+            response.get("schema_ref") != self.schema_ref
+            or response.get("schema_ref_was_implicit") is not False
+            or type(replayed) is not bool
+            or type(appended) is not int
+            or appended != len(datoms)
+            or cut.entry_count != prior.entry_count + appended
+        ):
+            raise AetherTransportError(
+                "append receipt identity/count mismatch; reconcile journal before retry"
+            )
         event_ids = tuple(event.event_id for event in events)
         return AppendReceipt(
-            cut=cut,
+            cut=cut.entry_count,
             event_ids=event_ids,
-            replayed=bool(response.get("replayed", False)),
+            replayed=replayed,
+            journal_cut=cut,
         )
 
     def history(self, work_package_id: str) -> list[IntellectEvent]:
@@ -209,7 +228,7 @@ class AetherHttpFabric:
             "parent_datom_ids": [],
             "confidence": 1.0,
             "trust_domain": "grandchallenge/intellect",
-            "schema_version": "intellect-v0",
+            "schema_version": self.schema_ref["version"],
         }
         return [
             {
@@ -272,22 +291,25 @@ def _stable_u64(value: str) -> int:
     return (int.from_bytes(digest[:8], "big") % ((1 << 63) - 1)) + 1
 
 
-def _extract_cut(response: dict[str, Any]) -> int:
-    candidates = [
-        response.get("cut"),
-        response.get("committed_cut"),
-        (response.get("receipt") or {}).get("cut")
-        if isinstance(response.get("receipt"), dict)
-        else None,
-    ]
-    for candidate in candidates:
-        if isinstance(candidate, int):
-            return candidate
-        if isinstance(candidate, dict):
-            for key in ("index", "offset", "value"):
-                if isinstance(candidate.get(key), int):
-                    return int(candidate[key])
-    raise AetherTransportError("append response did not contain a recognized cut")
+def _extract_cut(candidate: Any) -> JournalCutIdentity:
+    if isinstance(candidate, dict):
+        count = candidate.get("entry_count")
+        last = candidate.get("last_element")
+        digest = candidate.get("prefix_digest")
+        if (
+            type(count) is int
+            and count >= 0
+            and "last_element" in candidate
+            and ((count == 0 and last is None)
+                 or (count > 0 and type(last) is int and last > 0))
+            and isinstance(digest, str)
+            and len(digest) == 64
+            and all(c in "0123456789abcdef" for c in digest)
+        ):
+            return JournalCutIdentity(count, last, digest)
+    raise AetherTransportError(
+        "invalid native journal cut; reconcile journal before retry"
+    )
 
 
 def _optional(value: Any) -> str | None:

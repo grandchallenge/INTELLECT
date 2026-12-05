@@ -8,10 +8,20 @@ from .model import IntellectEvent
 
 
 @dataclass(frozen=True, slots=True)
+class JournalCutIdentity:
+    """Native journal-prefix identity; count alone is not an identity."""
+
+    entry_count: int
+    last_element: int | None
+    prefix_digest: str
+
+
+@dataclass(frozen=True, slots=True)
 class AppendReceipt:
     cut: int
     event_ids: tuple[str, ...]
     replayed: bool = False
+    journal_cut: JournalCutIdentity | None = None
 
 
 class CoordinationFabric(Protocol):
