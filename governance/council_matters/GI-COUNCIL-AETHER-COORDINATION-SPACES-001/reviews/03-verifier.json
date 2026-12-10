@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-AETHER-COORDINATION-SPACES-001",
+  "matter_sha256": "c9bd421967205a11b3af34c4554cdcef9ee604a66dbf7d339115c48700e7f53d",
+  "office": "verifier",
+  "reviewer_id": "openai-gpt-6.2-GI-COUNCIL-AETHER-COORDINATION-SPACES-001-verifier-logical-pass-1",
+  "decision": "approve_with_conditions",
+  "deliberation": "Pass metadata: reviewer_system_id=openai-gpt-6.2; logical_pass_id=GI-COUNCIL-AETHER-COORDINATION-SPACES-001/verifier/read-only-v1; mode=non_authoring_read_only; exact_subject=matter_sha256:c9bd421967205a11b3af34c4554cdcef9ee604a66dbf7d339115c48700e7f53d; proposal_commit=4878a05d99bde5fc42cfbfaab9f68e2cb88b6777. Same system, distinct logical office pass, not independent runtime. SR03 matched direct/native trajectories but failed economic gate; require accepted artifacts rather than matches or green checks.",
+  "discharged_obligations": [
+    "Define executable acceptance requirements."
+  ],
+  "findings": [
+    "Source lock, replay, acceptance oracle and held-out repair necessary; three runs descriptive."
+  ],
+  "conditions": [
+    "Freeze task, perturbations, resource ceilings and scoring; verify budget enforcement and hostile lease/replay tests."
+  ],
+  "residual_uncertainty": [
+    "No accepted workload selected."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-AETHER-COORDINATION-SPACES-001/proposal.md",
+    "governance/steward_directives/GI-STEWARD-0003.md",
+    "https://github.com/grandchallenge/AETHER/pull/189"
+  ]
+}
