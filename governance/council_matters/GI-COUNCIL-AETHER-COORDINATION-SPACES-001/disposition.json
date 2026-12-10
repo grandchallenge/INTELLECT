@@ -1,0 +1,36 @@
+{
+  "authority_boundary": "This compilation validates and summarizes Council records. It does not approve, merge, activate, ratify, or certify.",
+  "conditions": [
+    "Bound isolated WP01/02 by explicit resource ceiling and reuse inventory; prove transactional/replay/scope invariants; freeze nontrivial common research task, matched strong A/B/C, independent sessions, enforceable budgets, blind executable acceptance, disruption schedule and comparable full cost before WP03/04; retain failures and stop on no incremental value; WP05 only on passed gates; preserve GitHub/CONTROL/INTELLECT/MATHCERT authority, no production effects or reserved acts without separate authorization."
+  ],
+  "matter_id": "GI-COUNCIL-AETHER-COORDINATION-SPACES-001",
+  "matter_sha256": "c9bd421967205a11b3af34c4554cdcef9ee604a66dbf7d339115c48700e7f53d",
+  "office_decisions": {
+    "adversary": "approve_with_conditions",
+    "amanuensis": "approve_with_conditions",
+    "axiomatist": "approve_with_conditions",
+    "cartographer": "approve_with_conditions",
+    "composer": "approve_with_conditions",
+    "formalist": "approve_with_conditions",
+    "grammarian": "approve_with_conditions",
+    "referee": "approve_with_conditions",
+    "steward": "approve_with_conditions",
+    "verifier": "approve_with_conditions"
+  },
+  "procedural_disposition": "ready_with_conditions",
+  "ready_for_human_disposition": true,
+  "review_count": 10,
+  "review_sha256": {
+    "adversary": "6604ea1c3237d3aeb4393f3d3d55e693733edb21db0f11dcf0f5554e83bddb5c",
+    "amanuensis": "9e8e83d545c377bc6d63a98b8d449703b8a11fe25e625f111f2406751ec59376",
+    "axiomatist": "3baaa236245be977d3d30579a3386e0634c6541e42750dff61e1c064333745c0",
+    "cartographer": "10b0b16ccc440058528f234ad2846a56170572c324af8404ee30af9329c994dd",
+    "composer": "79370ba420b4d078222fc013fdb47a7a95ba8b0acab6dc3960434d9459de75b2",
+    "formalist": "abdc3dfb22e1ae182d462bdbf11306122abae113d7ca1910671bfd029027a06d",
+    "grammarian": "b26a3609cf8e92a192657e15593cf84c45d865558807b1faf6a22a33f9ee9350",
+    "referee": "6e17b2d7eae4f0a0c14c646c5c0926e42bd3c8657fd60eed199530f16a8dac3c",
+    "steward": "7b4c810cbd51c9da9576c7a34f107654860fd5c8819e16f6e6b1a2e1236b4a12",
+    "verifier": "7936103e67065cac152d74992797e654da49d738105c650406b00f9cfc5925de"
+  },
+  "schema_version": "1.0"
+}
