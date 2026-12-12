@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-SUPERCONDUCTIVITY-001",
+  "matter_sha256": "321088c599d0955fb854d7143bb8b0bdbe974129aa7958c8edcc497ef5de0d58",
+  "review_count": 10,
+  "office_decisions": {
+    "axiomatist": "approve_with_conditions",
+    "cartographer": "approve_with_conditions",
+    "verifier": "approve_with_conditions",
+    "adversary": "approve_with_conditions",
+    "formalist": "approve_with_conditions",
+    "steward": "approve_with_conditions",
+    "grammarian": "approve_with_conditions",
+    "composer": "approve_with_conditions",
+    "amanuensis": "approve_with_conditions",
+    "referee": "approve_with_conditions"
+  },
+  "review_sha256": {
+    "axiomatist": "d872268d6184f8477724cae5a92def94fd51631521d1e32495e722a5de601bd4",
+    "cartographer": "dbe1610b9a324c4320e1b7b90f22dac92b0e4c7e4d3dd49482f27ca0c25dc2d3",
+    "verifier": "2a57af7faf04912581c93115ddda41819dff8233c074a6c21e805c4deb636c86",
+    "adversary": "95c3231360763db25efcb9aaab742c189c5098477cdfc27a6d9091c01e1ee020",
+    "formalist": "2c7fe8e641eb0289ffedef123b869479aeae2c1afc838224c507fb3972684ba0",
+    "steward": "dfbccf19ada03321e3b23282b14b7f324b8698a6777336e57b37719deed39f3a",
+    "grammarian": "3776248ca266359aaeda2b49b96d1b358b97bd3a5b2a6080823e7ef7fd6570fc",
+    "composer": "e4083b7ed051fdf53cac7492f68e1c497baaef0344cb3374827c4258ab7a9995",
+    "amanuensis": "9a2e73bff044cc2206af6db5e01f33d088ef06a3b47cb77578c63117330a9166",
+    "referee": "50f2470a687c1c8af80f45a19c833ea3ac93d11c452496dfdeb5b6a09d9c1e40"
+  },
+  "procedural_disposition": "ready_with_conditions",
+  "ready_for_human_disposition": true,
+  "conditions": [
+    "Approve the comprehensive scientific direction only; before execution specify physically admissible models and operational observables, exact source/benchmark contracts, measured capacity and numerical per-package ceilings; require reference reproduction, strong matched baselines, uncertainty and negative controls, separate equilibrium/driven and pairing/coherence claims, preserve adverse evidence and redirect or stop nonproductive routes; use existing infrastructure and shared cross-front evidence; independent experimental replication and qualified specialist validation before discovery claims; no paid spend, external commitments, safety-critical work, deployment, certification or public commitments without separate applicable authority."
+  ],
+  "authority_boundary": "This compilation validates and summarizes Council records. It does not approve, merge, activate, ratify, or certify."
+}

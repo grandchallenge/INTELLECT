@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-SUPERCONDUCTIVITY-001",
+  "title": "Comprehensive superconductivity research programme",
+  "status": "before_council",
+  "decision_class": "advisory strategic research direction under existing authority",
+  "proposal_path": "governance/council_matters/GI-COUNCIL-SUPERCONDUCTIVITY-001/proposal.md",
+  "proposal_sha256": "4bd9db8b41937c139338177247158e5009388b00c661fd055c7b26b98092aa12",
+  "authority": {
+    "council_effect": "advisory",
+    "reserved_disposition": "human_steward",
+    "automation_may_activate": false,
+    "automation_may_certify_mathematics": false
+  },
+  "required_offices": [
+    "axiomatist",
+    "cartographer",
+    "verifier",
+    "adversary",
+    "formalist",
+    "steward",
+    "grammarian",
+    "composer",
+    "amanuensis",
+    "referee"
+  ],
+  "allowed_decisions": [
+    "approve",
+    "approve_with_conditions",
+    "changes_requested",
+    "reject",
+    "abstain"
+  ],
+  "review_directory": "governance/council_matters/GI-COUNCIL-SUPERCONDUCTIVITY-001/reviews",
+  "disposition_path": "governance/council_matters/GI-COUNCIL-SUPERCONDUCTIVITY-001/disposition.json"
+}
