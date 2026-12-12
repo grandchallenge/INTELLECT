@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-SUPERCONDUCTIVITY-001",
+  "matter_sha256": "321088c599d0955fb854d7143bb8b0bdbe974129aa7958c8edcc497ef5de0d58",
+  "office": "referee",
+  "reviewer_id": "openai-gpt-6.2-GI-COUNCIL-SUPERCONDUCTIVITY-001-referee-logical-pass-1",
+  "decision": "approve_with_conditions",
+  "deliberation": "reviewer_system_id=openai-gpt-6.2; logical_pass_id=GI-COUNCIL-SUPERCONDUCTIVITY-001/referee/read-only-v1; mode=non_authoring_read_only; exact_subject=matter_sha256:321088c599d0955fb854d7143bb8b0bdbe974129aa7958c8edcc497ef5de0d58; proposal_commit=e6c14b3a6da9672d5e44d8428f6142f118ef79fe. Same system, distinct logical audit phase, not independent runtime. The charter is scientifically coherent as an advisory direction; it establishes falsifiable initial routes and does not claim a discovery or GCL advantage. Major uncertainty is actual capability and practical validity. Conditional approval is appropriate for programme direction, not a blanket resource authorization.",
+  "discharged_obligations": [
+    "Reconcile the differentiated findings and apply acceptance boundary without editing the subject."
+  ],
+  "findings": [
+    "The charter is scientifically coherent as an advisory direction; it establishes falsifiable initial routes and does not claim a discovery or GCL advantage. Major uncertainty is actual capability and practical validity. Conditional approval is appropriate for programme direction, not a blanket resource authorization."
+  ],
+  "conditions": [
+    "Approve the comprehensive scientific direction only; before execution specify physically admissible models and operational observables, exact source/benchmark contracts, measured capacity and numerical per-package ceilings; require reference reproduction, strong matched baselines, uncertainty and negative controls, separate equilibrium/driven and pairing/coherence claims, preserve adverse evidence and redirect or stop nonproductive routes; use existing infrastructure and shared cross-front evidence; independent experimental replication and qualified specialist validation before discovery claims; no paid spend, external commitments, safety-critical work, deployment, certification or public commitments without separate applicable authority."
+  ],
+  "residual_uncertainty": [
+    "No experimental capability, benchmark performance, numerical resource envelope or room-temperature result established."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-SUPERCONDUCTIVITY-001/proposal.md",
+    "https://github.com/grandchallenge/INTELLECT/blob/e6c14b3a6da9672d5e44d8428f6142f118ef79fe/governance/steward_directives/GI-STEWARD-0003.md",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12994211/"
+  ]
+}
