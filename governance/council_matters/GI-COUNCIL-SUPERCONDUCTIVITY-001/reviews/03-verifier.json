@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-SUPERCONDUCTIVITY-001",
+  "matter_sha256": "321088c599d0955fb854d7143bb8b0bdbe974129aa7958c8edcc497ef5de0d58",
+  "office": "verifier",
+  "reviewer_id": "openai-gpt-6.2-GI-COUNCIL-SUPERCONDUCTIVITY-001-verifier-logical-pass-1",
+  "decision": "approve_with_conditions",
+  "deliberation": "reviewer_system_id=openai-gpt-6.2; logical_pass_id=GI-COUNCIL-SUPERCONDUCTIVITY-001/verifier/read-only-v1; mode=non_authoring_read_only; exact_subject=matter_sha256:321088c599d0955fb854d7143bb8b0bdbe974129aa7958c8edcc497ef5de0d58; proposal_commit=e6c14b3a6da9672d5e44d8428f6142f118ef79fe. Same system, distinct logical audit phase, not independent runtime. The benchmark plan names known systems, negatives and comparators; a retrospective oracle cannot establish savings in real DFT wall time without prospective checks. Numerical convergence and calibration are necessary.",
+  "discharged_obligations": [
+    "Assess reproducibility and measurement contracts."
+  ],
+  "findings": [
+    "The benchmark plan names known systems, negatives and comparators; a retrospective oracle cannot establish savings in real DFT wall time without prospective checks. Numerical convergence and calibration are necessary."
+  ],
+  "conditions": [
+    "Freeze source revisions, units, pressure/field conditions, family splits, oracle acquisition cost, error bars, abstention policy and reference tolerances; reproduce at least one conventional calculation before comparative claims."
+  ],
+  "residual_uncertainty": [
+    "Data availability, reference uncertainty and achievable cost savings unverified."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-SUPERCONDUCTIVITY-001/proposal.md",
+    "https://github.com/grandchallenge/INTELLECT/blob/e6c14b3a6da9672d5e44d8428f6142f118ef79fe/governance/steward_directives/GI-STEWARD-0003.md",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12994211/"
+  ]
+}

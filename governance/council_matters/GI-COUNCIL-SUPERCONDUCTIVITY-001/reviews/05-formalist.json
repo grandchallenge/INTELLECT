@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-SUPERCONDUCTIVITY-001",
+  "matter_sha256": "321088c599d0955fb854d7143bb8b0bdbe974129aa7958c8edcc497ef5de0d58",
+  "office": "formalist",
+  "reviewer_id": "openai-gpt-6.2-GI-COUNCIL-SUPERCONDUCTIVITY-001-formalist-logical-pass-1",
+  "decision": "approve_with_conditions",
+  "deliberation": "reviewer_system_id=openai-gpt-6.2; logical_pass_id=GI-COUNCIL-SUPERCONDUCTIVITY-001/formalist/read-only-v1; mode=non_authoring_read_only; exact_subject=matter_sha256:321088c599d0955fb854d7143bb8b0bdbe974129aa7958c8edcc497ef5de0d58; proposal_commit=e6c14b3a6da9672d5e44d8428f6142f118ef79fe. Same system, distinct logical audit phase, not independent runtime. The gap crossing and finite difference interaction are model-conditional. Eigenvalue differentiability requires isolated simple eigenvalues and nondegenerate crossing; finite difference depends on common baseline and physically feasible joint interventions.",
+  "discharged_obligations": [
+    "Convert proposed principles into precise testable contracts."
+  ],
+  "findings": [
+    "The gap crossing and finite difference interaction are model-conditional. Eigenvalue differentiability requires isolated simple eigenvalues and nondegenerate crossing; finite difference depends on common baseline and physically feasible joint interventions."
+  ],
+  "conditions": [
+    "Freeze mathematical definitions, units, error bounds and comparator contracts per work package; state sufficient versus necessary certificates and phase-set coverage explicitly."
+  ],
+  "residual_uncertainty": [
+    "No general theorem links calculated certificates to actual synthesizability."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-SUPERCONDUCTIVITY-001/proposal.md",
+    "https://github.com/grandchallenge/INTELLECT/blob/e6c14b3a6da9672d5e44d8428f6142f118ef79fe/governance/steward_directives/GI-STEWARD-0003.md",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12994211/"
+  ]
+}

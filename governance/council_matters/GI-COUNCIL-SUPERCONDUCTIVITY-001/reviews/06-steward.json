@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-SUPERCONDUCTIVITY-001",
+  "matter_sha256": "321088c599d0955fb854d7143bb8b0bdbe974129aa7958c8edcc497ef5de0d58",
+  "office": "steward",
+  "reviewer_id": "openai-gpt-6.2-GI-COUNCIL-SUPERCONDUCTIVITY-001-steward-logical-pass-1",
+  "decision": "approve_with_conditions",
+  "deliberation": "reviewer_system_id=openai-gpt-6.2; logical_pass_id=GI-COUNCIL-SUPERCONDUCTIVITY-001/steward/read-only-v1; mode=non_authoring_read_only; exact_subject=matter_sha256:321088c599d0955fb854d7143bb8b0bdbe974129aa7958c8edcc497ef5de0d58; proposal_commit=e6c14b3a6da9672d5e44d8428f6142f118ef79fe. Same system, distinct logical audit phase, not independent runtime. Comprehensive inquiry is justified without simultaneously committing all fronts. Existing local compute and public data are sensible; current capacity and actual cost are not measured in this docket.",
+  "discharged_obligations": [
+    "Assess resource proportionality and opportunity cost."
+  ],
+  "findings": [
+    "Comprehensive inquiry is justified without simultaneously committing all fronts. Existing local compute and public data are sensible; current capacity and actual cost are not measured in this docket."
+  ],
+  "conditions": [
+    "Before execution register numerical resource ceilings and measured capacity for each initial tranche; prioritize substantive scientific outputs, reuse infrastructure, stop or reallocate weak routes; no new paid spend or external commitments."
+  ],
+  "residual_uncertainty": [
+    "Available compute and domain personnel not yet established."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-SUPERCONDUCTIVITY-001/proposal.md",
+    "https://github.com/grandchallenge/INTELLECT/blob/e6c14b3a6da9672d5e44d8428f6142f118ef79fe/governance/steward_directives/GI-STEWARD-0003.md",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12994211/"
+  ]
+}
