@@ -1,9 +1,20 @@
 from __future__ import annotations
 
 import unittest
+from copy import deepcopy
 
 from grand_intellect.aether import AetherHttpFabric, AetherTransportError
 from grand_intellect.model import IntellectEvent
+
+SCHEMA = {"version": "intellect_v0", "digest": "a" * 64}
+RECEIPT = {
+    "schema_ref": SCHEMA,
+    "schema_ref_was_implicit": False,
+    "prior_cut": {"entry_count": 0, "last_element": None, "prefix_digest": "b" * 64},
+    "committed_cut": {"entry_count": 8, "last_element": 817, "prefix_digest": "c" * 64},
+    "appended": 8,
+    "idempotent_replay": False,
+}
 
 
 class FakeTransport:
@@ -12,6 +23,7 @@ class FakeTransport:
             "resource_limits_v1",
             "pagination_v1",
         ]
+        self.receipt = deepcopy(RECEIPT)
         self.calls: list[tuple[str, str, dict | None, dict[str, str]]] = []
 
     def __call__(
@@ -25,7 +37,7 @@ class FakeTransport:
         if url.endswith("/v1/status"):
             return {"capabilities": self.capabilities}
         if url.endswith("/v1/append"):
-            return {"committed_cut": 8, "replayed": False}
+            return deepcopy(self.receipt)
         if "/v1/history/page" in url:
             return {
                 "page": {
@@ -73,7 +85,7 @@ class PagedHistoryTransport(FakeTransport):
             "http://aether.test",
             bearer_token="secret",
             namespace="test",
-            schema_ref={"name": "intellect", "version": 0},
+            schema_ref=SCHEMA,
             transport=self,
         )
         self.pages = [temporary._event_datoms(first), temporary._event_datoms(second)]
@@ -118,7 +130,7 @@ class AetherAdapterTests(unittest.TestCase):
             "http://aether.test",
             bearer_token="secret",
             namespace="intellect-test",
-            schema_ref={"name": "intellect", "version": 0},
+            schema_ref=SCHEMA,
             transport=transport,
         )
         event = IntellectEvent(
@@ -130,6 +142,9 @@ class AetherAdapterTests(unittest.TestCase):
         )
         receipt = fabric.append([event])
         self.assertEqual(receipt.cut, 8)
+        self.assertEqual(receipt.journal_cut.last_element, 817)
+        self.assertEqual(receipt.journal_cut.prefix_digest, "c" * 64)
+        self.assertFalse(receipt.replayed)
         self.assertEqual(len(transport.calls), 2)
         _, _, payload, headers = transport.calls[1]
         assert payload is not None
@@ -142,10 +157,53 @@ class AetherAdapterTests(unittest.TestCase):
         )
         self.assertTrue(
             all(
-                datom["provenance"]["schema_version"] == "intellect-v0"
+                datom["provenance"]["schema_version"] == SCHEMA["version"]
                 for datom in payload["datoms"]
             )
         )
+
+    def test_native_replay_preserves_cut(self) -> None:
+        transport = FakeTransport()
+        fabric = AetherHttpFabric(
+            "http://aether.test", bearer_token="test", namespace="test",
+            schema_ref=SCHEMA, transport=transport,
+        )
+        event = IntellectEvent(event_type="observation", work_package_id="WP",
+                              actor="observer", payload={}, idempotency_key="same")
+        first = fabric.append([event])
+        transport.receipt["idempotent_replay"] = True
+        replay = fabric.append([event])
+        self.assertTrue(replay.replayed)
+        self.assertEqual(first.journal_cut, replay.journal_cut)
+        self.assertEqual(first.event_ids, replay.event_ids)
+
+    def test_malformed_or_foreign_receipt_rejected(self) -> None:
+        event = IntellectEvent(event_type="observation", work_package_id="WP",
+                              actor="observer", payload={})
+        for field, value in (
+            ("committed_cut", 8),
+            ("committed_cut", {"entry_count": 8, "last_element": 817, "prefix_digest": "broken"}),
+            ("committed_cut", {"entry_count": True, "last_element": 817, "prefix_digest": "c" * 64}),
+            ("schema_ref", {"version": "wrong", "digest": "a" * 64}),
+            ("schema_ref_was_implicit", True),
+            ("idempotent_replay", "false"),
+            ("appended", 7),
+            ("prior_cut", {"entry_count": 1, "last_element": 7, "prefix_digest": "b" * 64}),
+        ):
+            with self.subTest(field=field, value=value):
+                transport = FakeTransport()
+                transport.receipt[field] = value
+                fabric = AetherHttpFabric(
+                    "http://aether.test", bearer_token="test", namespace="test",
+                    schema_ref=SCHEMA, transport=transport,
+                )
+                with self.assertRaisesRegex(AetherTransportError, "reconcile journal"):
+                    fabric.append([event])
+
+    def test_unbound_schema_rejected(self) -> None:
+        with self.assertRaises(ValueError):
+            AetherHttpFabric("http://aether.test", bearer_token="test",
+                             namespace="test", schema_ref={"version": "intellect_v0"})
 
     def test_missing_capability_fails_closed(self) -> None:
         transport = FakeTransport(capabilities=["pagination_v1"])
@@ -153,7 +211,7 @@ class AetherAdapterTests(unittest.TestCase):
             "http://aether.test",
             bearer_token="secret",
             namespace="intellect-test",
-            schema_ref={"name": "intellect", "version": 0},
+            schema_ref=SCHEMA,
             transport=transport,
         )
         with self.assertRaises(AetherTransportError):
@@ -165,7 +223,7 @@ class AetherAdapterTests(unittest.TestCase):
             "http://aether.test",
             bearer_token="secret",
             namespace="intellect-test",
-            schema_ref={"name": "intellect", "version": 0},
+            schema_ref=SCHEMA,
             transport=transport,
         )
         events = fabric.history("WP-HISTORY")
