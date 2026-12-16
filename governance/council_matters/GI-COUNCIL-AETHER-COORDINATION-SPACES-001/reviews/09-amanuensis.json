@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-AETHER-COORDINATION-SPACES-001",
+  "matter_sha256": "c9bd421967205a11b3af34c4554cdcef9ee604a66dbf7d339115c48700e7f53d",
+  "office": "amanuensis",
+  "reviewer_id": "openai-gpt-6.2-GI-COUNCIL-AETHER-COORDINATION-SPACES-001-amanuensis-logical-pass-1",
+  "decision": "approve_with_conditions",
+  "deliberation": "Pass metadata: reviewer_system_id=openai-gpt-6.2; logical_pass_id=GI-COUNCIL-AETHER-COORDINATION-SPACES-001/amanuensis/read-only-v1; mode=non_authoring_read_only; exact_subject=matter_sha256:c9bd421967205a11b3af34c4554cdcef9ee604a66dbf7d339115c48700e7f53d; proposal_commit=4878a05d99bde5fc42cfbfaab9f68e2cb88b6777. Same system, distinct logical office pass, not independent runtime. Preserve failures including auth, quota and budget. Keep exact source, protocol, receipts and adjudication distinct from admission.",
+  "discharged_obligations": [
+    "Ensure durable continuity."
+  ],
+  "findings": [
+    "Proposal cites protected source and earlier negative disposition."
+  ],
+  "conditions": [
+    "Record frozen identities, failures, costs and missingness on #176; alert actionable blocks; no silent replacements."
+  ],
+  "residual_uncertainty": [
+    "Independent provider attestation absent."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-AETHER-COORDINATION-SPACES-001/proposal.md",
+    "governance/steward_directives/GI-STEWARD-0003.md",
+    "https://github.com/grandchallenge/AETHER/issues/176"
+  ]
+}
