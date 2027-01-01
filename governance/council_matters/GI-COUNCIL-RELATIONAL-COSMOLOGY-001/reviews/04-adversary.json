@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-RELATIONAL-COSMOLOGY-001",
+  "matter_sha256": "d16f249412410053cdddea9db9ec5a2cf9854c4922c7eea10d8c722e7831b07e",
+  "office": "adversary",
+  "reviewer_id": "codex-GI-COUNCIL-RELATIONAL-COSMOLOGY-001/adversary/v1",
+  "decision": "approve_with_conditions",
+  "deliberation": "reviewer_system_id=openai-codex-rc001; logical_pass_id=GI-COUNCIL-RELATIONAL-COSMOLOGY-001/adversary/v1; mode=non_authoring_read_only; exact_subject=matter_sha256:d16f249412410053cdddea9db9ec5a2cf9854c4922c7eea10d8c722e7831b07e; proposal_commit=5dd46485bf0d4449906007e4d749296b7afe0045. One system with separate logical passes. Two long cycles defeat every fixed-radius additive observer in scope. A time-dependent process can see paths leaving that radius. Its detection alone cannot supply a variational preference. A volume term can fit acceleration by assumption.",
+  "discharged_obligations": [
+    "Seek counterexamples to the revised direction without editing it."
+  ],
+  "findings": [
+    "Two long cycles defeat every fixed-radius additive observer in scope. A time-dependent process can see paths leaving that radius. Its detection alone cannot supply a variational preference. A volume term can fit acceleration by assumption."
+  ],
+  "conditions": [
+    "Require the disconnected competitors and the shifted-energy control at every relevant promotion. Reject claims of emergence from detector output alone."
+  ],
+  "residual_uncertainty": [
+    "Gapless or size-dependent interactions evade this particular obstruction."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-RELATIONAL-COSMOLOGY-001/proposal.md",
+    "https://github.com/grandchallenge/INTELLECT/blob/5dd46485bf0d4449906007e4d749296b7afe0045/governance/council_matters/GI-COUNCIL-RELATIONAL-COSMOLOGY-001/proposal.md"
+  ]
+}

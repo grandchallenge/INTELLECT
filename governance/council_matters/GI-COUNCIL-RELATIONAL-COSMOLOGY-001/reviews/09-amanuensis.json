@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-RELATIONAL-COSMOLOGY-001",
+  "matter_sha256": "d16f249412410053cdddea9db9ec5a2cf9854c4922c7eea10d8c722e7831b07e",
+  "office": "amanuensis",
+  "reviewer_id": "codex-GI-COUNCIL-RELATIONAL-COSMOLOGY-001/amanuensis/v1",
+  "decision": "approve_with_conditions",
+  "deliberation": "reviewer_system_id=openai-codex-rc001; logical_pass_id=GI-COUNCIL-RELATIONAL-COSMOLOGY-001/amanuensis/v1; mode=non_authoring_read_only; exact_subject=matter_sha256:d16f249412410053cdddea9db9ec5a2cf9854c4922c7eea10d8c722e7831b07e; proposal_commit=5dd46485bf0d4449906007e4d749296b7afe0045. One system with separate logical passes. Readback of both files at the proposal commit matched the compiled inputs. WP01 fixes four sizes, two scales and an independent comparison. The prior ATG article is pinned as working research.",
+  "discharged_obligations": [
+    "Verify durable binding and continuation instructions."
+  ],
+  "findings": [
+    "Readback of both files at the proposal commit matched the compiled inputs. WP01 fixes four sizes, two scales and an independent comparison. The prior ATG article is pinned as working research."
+  ],
+  "conditions": [
+    "Retain the exact proposal, compiler output, replay and subsequent negative results. Rebind reviews on material revisions."
+  ],
+  "residual_uncertainty": [
+    "Protected admission remains a distinct operation."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-RELATIONAL-COSMOLOGY-001/proposal.md",
+    "https://github.com/grandchallenge/INTELLECT/blob/5dd46485bf0d4449906007e4d749296b7afe0045/governance/council_matters/GI-COUNCIL-RELATIONAL-COSMOLOGY-001/proposal.md"
+  ]
+}

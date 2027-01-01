@@ -1,0 +1,36 @@
+{
+  "authority_boundary": "This compilation validates and summarizes Council records. It does not approve, merge, activate, ratify, or certify.",
+  "conditions": [
+    "Recommend the bounded direction with Steward activation reserved. Freeze assumptions, measure and clock. Retain disconnected, offset and literature controls, absolute signal scales and reproducible labeled counts. Separate detection, selection, gravitational coupling and empirical prediction. Preserve adverse evidence, re-review changed subjects, and make no paid, certification or public commitment."
+  ],
+  "matter_id": "GI-COUNCIL-RELATIONAL-COSMOLOGY-001",
+  "matter_sha256": "d16f249412410053cdddea9db9ec5a2cf9854c4922c7eea10d8c722e7831b07e",
+  "office_decisions": {
+    "adversary": "approve_with_conditions",
+    "amanuensis": "approve_with_conditions",
+    "axiomatist": "approve_with_conditions",
+    "cartographer": "approve_with_conditions",
+    "composer": "approve_with_conditions",
+    "formalist": "approve_with_conditions",
+    "grammarian": "approve_with_conditions",
+    "referee": "approve_with_conditions",
+    "steward": "approve_with_conditions",
+    "verifier": "approve_with_conditions"
+  },
+  "procedural_disposition": "ready_with_conditions",
+  "ready_for_human_disposition": true,
+  "review_count": 10,
+  "review_sha256": {
+    "adversary": "706b747603a60c5811ecc745a9278e5eff767352d4997b3f52c6a2b97abd366a",
+    "amanuensis": "e21e9dfc7d236a3ebc65b0a6f15477c12ffedc8432a14b3349528661efba4b76",
+    "axiomatist": "e1c825a79ca131d65bc28b31a131e083eec1b164fa3d3e2f077fa7fc3f58acf1",
+    "cartographer": "4d14f5faea540ba10feb5770b6b7881c316468dfb40b66349aff5c8890f938f9",
+    "composer": "d594bd5f6b42d090495fb3a94063072a90583106d73d75b1892d57ca52386047",
+    "formalist": "6cb813cb7f082abff2547e295b498dbc2ee3000beb7ccde96f798783ae53ab38",
+    "grammarian": "32b6f9b40b46a565c1c2ec7330f7d9169403b2ddeb679d66ddfb7f21a0dc6ad8",
+    "referee": "ca0496ee87240264bbe7b81cf961e70c1085b49b2e95a8685b01be53164a560f",
+    "steward": "e4fc468e4160262d0fc3646bfb513399a33db7c54c95a87f8a46f365d1838e42",
+    "verifier": "77e9e391df7e512c1a9cec45bad5af34fbe2302fb856b045aa3410efd82af838"
+  },
+  "schema_version": "1.0"
+}
