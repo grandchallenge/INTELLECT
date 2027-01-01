@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-RELATIONAL-COSMOLOGY-001",
+  "title": "Relational cosmology and the origin of geometry, gravitation and the dark sector",
+  "status": "before_council",
+  "decision_class": "advisory strategic research direction under existing authority",
+  "proposal_path": "governance/council_matters/GI-COUNCIL-RELATIONAL-COSMOLOGY-001/proposal.md",
+  "proposal_sha256": "334a6e1d27d87bb31152f29b718d1839407f5bad29b0b56bb01cf74799d94666",
+  "authority": {
+    "council_effect": "advisory",
+    "reserved_disposition": "human_steward",
+    "automation_may_activate": false,
+    "automation_may_certify_mathematics": false
+  },
+  "required_offices": [
+    "axiomatist",
+    "cartographer",
+    "verifier",
+    "adversary",
+    "formalist",
+    "steward",
+    "grammarian",
+    "composer",
+    "amanuensis",
+    "referee"
+  ],
+  "allowed_decisions": [
+    "approve",
+    "approve_with_conditions",
+    "changes_requested",
+    "reject",
+    "abstain"
+  ],
+  "review_directory": "governance/council_matters/GI-COUNCIL-RELATIONAL-COSMOLOGY-001/reviews",
+  "disposition_path": "governance/council_matters/GI-COUNCIL-RELATIONAL-COSMOLOGY-001/disposition.json"
+}
