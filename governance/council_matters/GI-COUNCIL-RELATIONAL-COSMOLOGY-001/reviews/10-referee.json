@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "matter_id": "GI-COUNCIL-RELATIONAL-COSMOLOGY-001",
+  "matter_sha256": "d16f249412410053cdddea9db9ec5a2cf9854c4922c7eea10d8c722e7831b07e",
+  "office": "referee",
+  "reviewer_id": "codex-GI-COUNCIL-RELATIONAL-COSMOLOGY-001/referee/v1",
+  "decision": "approve_with_conditions",
+  "deliberation": "reviewer_system_id=openai-codex-rc001; logical_pass_id=GI-COUNCIL-RELATIONAL-COSMOLOGY-001/referee/v1; mode=non_authoring_read_only; exact_subject=matter_sha256:d16f249412410053cdddea9db9ec5a2cf9854c4922c7eea10d8c722e7831b07e; proposal_commit=5dd46485bf0d4449906007e4d749296b7afe0045. One system with separate logical passes. The objections defeat a direct inference of geometry from neighbour count and vacuum pressure from spectra. Revision 1 makes both failures controls, supplies a reproducible finite test, and isolates selection as the remaining question. Conditional advisory approval is proportionate.",
+  "discharged_obligations": [
+    "Adjudicate the unchanged subject against the nine prior office findings."
+  ],
+  "findings": [
+    "The objections defeat a direct inference of geometry from neighbour count and vacuum pressure from spectra. Revision 1 makes both failures controls, supplies a reproducible finite test, and isolates selection as the remaining question. Conditional advisory approval is proportionate."
+  ],
+  "conditions": [
+    "Recommend the bounded direction with Steward activation reserved. Freeze assumptions, measure and clock. Retain disconnected, offset and literature controls, absolute signal scales and reproducible labeled counts. Separate detection, selection, gravitational coupling and empirical prediction. Preserve adverse evidence, re-review changed subjects, and make no paid, certification or public commitment."
+  ],
+  "residual_uncertainty": [
+    "The existence of a physically viable law remains unresolved."
+  ],
+  "evidence_refs": [
+    "governance/council_matters/GI-COUNCIL-RELATIONAL-COSMOLOGY-001/proposal.md",
+    "https://github.com/grandchallenge/INTELLECT/blob/5dd46485bf0d4449906007e4d749296b7afe0045/governance/council_matters/GI-COUNCIL-RELATIONAL-COSMOLOGY-001/proposal.md"
+  ]
+}
